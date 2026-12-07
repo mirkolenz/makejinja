@@ -6,11 +6,11 @@ workflows:
     '.github/workflows/autofix.yml':
         - 'actions/checkout@v7'
         - 'autofix-ci/action@v1'
-        - 'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71'
+        - 'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         - 'determinatesystems/nix-installer-action@v23'
     '.github/workflows/check.yml':
         - 'actions/checkout@v7'
-        - 'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71'
+        - 'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         - 'determinatesystems/nix-installer-action@v23'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7'
@@ -21,7 +21,7 @@ workflows:
         - 'actions/upload-pages-artifact@v5'
         - 'astral-sh/attest-action@v0.0.7'
         - 'astral-sh/setup-uv@v10.3.3'
-        - 'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71'
+        - 'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         - 'cihelper/action-semanticrelease-uv@v1'
         - 'determinatesystems/nix-installer-action@v23'
         - 'docker/setup-qemu-action@v4'
@@ -95,9 +95,9 @@ dependencies:
         commit: 'sha1-c5b2d67aa2274e7b5a18224e8171550871fc7e4a'
         owner_id: 114818642
         repo_id: 544055925
-    'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71':
-        ref: 'master'
-        commit: 'sha1-5f2d7c5294214f71b873db4b969586b980625e71'
+    'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d':
+        ref: 'v18.0.0'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'cihelper/action-semanticrelease-uv@v1':
